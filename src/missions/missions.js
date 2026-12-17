@@ -1,0 +1,1 @@
+export class MissionSystem{constructor(world,mech){this.world=world;this.mech=mech;this.elapsed=0;}update(dt){this.elapsed+=dt;}}
