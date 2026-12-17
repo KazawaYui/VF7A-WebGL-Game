@@ -1,0 +1,6 @@
+<!doctype html><html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VF-7A | Variable Fighter</title></head><body>
+<div id="webgl-error" hidden><section><h1>VF-7A không thể khởi chạy</h1><p>Hãy bật WebGL 2 và tăng tốc phần cứng</p><small>Kiểm tra trình duyệt, driver đồ họa và cài đặt tăng tốc phần cứng.</small></section></div>
+<div id="app"><canvas id="game-canvas"></canvas><header><b>VF-7A</b><span>VARIABLE FIGHTER SYSTEM</span><label>● SYSTEM ONLINE <i id="fps">-- FPS</i></label></header>
+<aside class="left"><small>COMBAT FRAME</small><h1 id="mode-title">BATTROID</h1><p id="mode-description">GROUND COMBAT CONFIGURATION</p><div>THRUST <b id="thrust-value">0%</b></div><meter id="thrust-meter" min="0" max="100" value="0"></meter><div>ALTITUDE <b id="altitude-value">000</b></div><div>MISSION <b>PATROL</b></div></aside>
+<aside class="right"><small>TRANSFORMATION</small><button data-mode="battroid" class="active">01　BATTROID</button><button data-mode="gerwalk">02　GERWALK</button><button data-mode="fighter">03　FIGHTER</button><small>Phím 1 / 2 / 3 để biến hình</small></aside>
+<footer>W A S D — MOVE　 SPACE — BOOST / ASCEND　 SHIFT — DESCEND　 DRAG — CAMERA　 R — RESET</footer><div id="toast"></div></div><script type="module" src="/src/main.js"></script></body></html>
